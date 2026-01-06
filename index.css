@@ -1,0 +1,95 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: "Source Sans 3", sans-serif;
+
+}
+
+
+.header {
+    border-bottom: 1px solid #C6C6C6;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    
+}
+
+
+.header img {
+    height: 40px;
+}
+
+.header img:first-child {
+    width: auto;
+}
+
+
+
+.avatar {
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+   
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+h1 {
+    font-size: 20px;
+    font-weight: 700;
+    
+}
+h1, h2 {
+    margin: 0px;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    margin: 12px;
+}
+#user-post {
+    display: block;
+    width: 100%;
+    height: auto;
+    
+}
+
+.reactions {
+    padding: 10px 20px;
+}
+
+#reaction {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+p {
+    margin: 10px 10px;
+}
+.likes {
+    padding: 5px 5px;
+}
+
+span {
+    font-weight: bold;
+}
+#reaction img {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+h2 {
+    font-size: 16px;
+    font-weight: 300;
+}
+
+.avatar-vangogh {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
